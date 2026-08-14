@@ -1,0 +1,33 @@
+{
+  "compilerOptions": {
+    "target": "es2022",
+    "module": "commonjs",
+    "moduleResolution": "node",
+    "tsc": "tsc --noEmit",
+    "outDir": "./dist",
+    "rootDir": "./",
+    "types": [
+      "cypress",
+      "node"
+    ],
+    "strict": false,
+    "skipLibCheck": true,
+    "type": "module",
+    "scripts": {
+      "tsc": "tsc --noEmit"
+    },
+    "devDependencies": {
+      "typescript": "^5.9.3"
+    }
+  },
+  "include": [
+    "cypress/**/*.ts",
+    "cypress.config.ts"
+  ],
+  "scripts": {
+    "tsc": "tsc"
+  },
+  "devDependencies": {
+    "cypress": "^13.15.0"
+  }
+}
