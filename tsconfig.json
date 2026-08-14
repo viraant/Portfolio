@@ -1,0 +1,14 @@
+{
+  "compilerOptions": {
+    "target": "es2022",
+    "module": "esnext",
+    "moduleResolution": "bundler",
+    "types": ["cypress", "node"],
+    "outDir": "./dist",
+    "rootDir": "./",
+    "strict": false,
+    "skipLibCheck": true,
+    "isolatedModules": true
+  },
+  "include": ["cypress/**/*.ts", "cypress.config.ts"]
+}
