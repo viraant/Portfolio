@@ -1,2 +1,3 @@
 # Portfolio
-Examples of my past work
+
+An example of e2e tests on an e-shop using Cypress with TypeScript.
