@@ -31,6 +31,7 @@ Clone the repository:
 Bash
 git clone [https://github.com/viraant/AQA-E2E-Cypress-Typescript.git](https://github.com/viraant/AQA-E2E-Cypress-Typescript.git)
 cd AQA-E2E-Cypress-Typescript
+
 Install dependencies:
 
 Bash
