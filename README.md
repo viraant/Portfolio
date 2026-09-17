@@ -46,7 +46,7 @@ npm run cypress:open
 or
 npx cypress open
 2. Headless Mode (CLI)
-Runs all tests headlessly in the default configured browser (ideal for CI/CD pipelines).
+Runs all tests headlessly in the default configured browser.
 
 Bash
 npm run cypress:run
