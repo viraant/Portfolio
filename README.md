@@ -19,13 +19,13 @@ An end-to-end (E2E) automation testing framework built using **Cypress** and **T
 ├── package.json        # Dependencies and scripts
 └── README.md           # Project documentation
 ```
-Prerequisites
+### Prerequisites
 Make sure you have the following installed on your machine:
 
 Node.js (LTS version recommended)
 
 npm, yarn, or pnpm
-Intstallation:
+### Intstallation:
 Clone the repository:
 
 Bash
@@ -36,18 +36,18 @@ Install dependencies:
 Bash
 npm install
 
-Usage & Running Tests
+### Usage & Running Tests
 1. Interactive Mode (Cypress Test Runner)
 Opens the Cypress Launchpad UI, allowing you to run tests in real-time browsers.
 
 Bash
 npm run cypress:open
-# or
+or
 npx cypress open
 2. Headless Mode (CLI)
 Runs all tests headlessly in the default configured browser (ideal for CI/CD pipelines).
 
 Bash
 npm run cypress:run
-# or
+or
 npx cypress run
